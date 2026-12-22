@@ -1,0 +1,29 @@
+name: Solicitar licença
+description: Pedir licença comercial para as peças GLB de Vigia de Maré
+title: "Interesse em licença do Vigia de Maré"
+body:
+  - type: dropdown
+    id: productions
+    attributes:
+      label: Número de produções
+      options:
+        - Uma produção por R$389
+        - Até três produções por R$690
+    validations:
+      required: true
+  - type: dropdown
+    id: use
+    attributes:
+      label: Formato de produção
+      options:
+        - Jogo
+        - Animação ou vídeo
+        - Aplicativo ou visualização
+        - Outro
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Observações opcionais
+      description: Informe apenas requisitos públicos. Dados de contato, projetos sigilosos e dados de pagamento devem ficar fora deste pedido público.

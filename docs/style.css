@@ -1,0 +1,30 @@
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#111f26;color:#f4f1e7;font-family:system-ui,sans-serif;line-height:1.55}
+a{color:inherit}a:focus-visible{outline:3px solid #ffd481;outline-offset:5px}
+.mast,main,footer{max-width:91rem;margin:auto;padding-inline:clamp(1.1rem,4vw,4rem)}
+.mast{display:flex;align-items:center;justify-content:space-between;min-height:4.5rem;gap:1rem;flex-wrap:wrap}
+.mast nav{display:flex;flex-wrap:wrap;gap:clamp(1rem,4vw,3rem)}
+.wordmark,.mast nav a{text-decoration:none}
+.wordmark{font-weight:750}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center;border:1px solid #3d5962;overflow:hidden;background:#152a33}
+.intro{padding:clamp(1.35rem,4vw,4rem)}
+.intro>p:not(.category),.checkout>div>p:not(.price),footer{color:#cad7d7}
+.category{font-size:.83rem;color:#ffcd7b}
+h1,h2,h3,p{margin-block:0}
+h1{font-size:clamp(3rem,7vw,7.7rem);line-height:.86;letter-spacing:-.075em;margin:.28em 0}
+h2{font-size:clamp(1.8rem,4vw,3.2rem);line-height:1.05;letter-spacing:-.04em;margin-bottom:1.25rem}
+.hero img{display:block;width:100%;height:100%;object-fit:cover}
+.action{display:inline-flex;padding:.7rem 1.1rem;font-weight:750;background:#ffd481;color:#172026;text-decoration:none;margin-top:1.2rem}
+.pieces,.checkout{margin-block:clamp(3rem,8vw,6.25rem)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.grid article{border-bottom:1px solid #46636c;padding-bottom:1rem}
+.grid img{display:block;width:100%;height:auto;aspect-ratio:3/2}
+.grid h3{margin:.75rem 0 .15rem}
+.grid p{color:#bfcece;font-size:.92rem}
+.sample{display:inline-block;margin-top:1.2rem}
+.checkout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;border-block:1px solid #46636c;padding-block:2rem}
+.price{font-weight:750;font-size:2rem;margin-bottom:.3rem}
+.price span{font-size:1rem;font-weight:500}
+footer{padding-bottom:2.5rem;font-size:.88rem}
+@media(max-width:52rem){.hero{grid-template-columns:1fr}.hero img{height:auto}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,15.5rem),1fr))}.checkout{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
